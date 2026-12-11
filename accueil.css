@@ -116,11 +116,11 @@ nav a:hover{
 }
 
 /* Image de chaque slide (le dégradé sert de secours si l'image est absente) */
-.N1{ --img: url(/images/arriere-plan.jpeg), linear-gradient(90deg, #000000aa, #aeaaaa46); }
-.N2{ --img: url(/images/ambulance.jpeg), linear-gradient(90deg, #000000aa, #aeaaaa00); }
-.N3{ --img: url(/images/services.jpeg), linear-gradient(90deg, #000000aa, #aeaaaa00); }
-.N4{ --img: url(/images/services.jpeg), linear-gradient(135deg,#2a6a9c,#1b3a66); }
-.N5{ --img: url(/images/actus.jpeg), linear-gradient(135deg,#1f6f78,#1b3a66); }
+.N1{ --img: url(images/arriere-plan.jpeg), linear-gradient(90deg, #000000aa, #aeaaaa46); }
+.N2{ --img: url(images/ambulance.jpeg), linear-gradient(90deg, #000000aa, #aeaaaa00); }
+.N3{ --img: url(images/services.jpeg), linear-gradient(90deg, #000000aa, #aeaaaa00); }
+.N4{ --img: url(images/services.jpeg), linear-gradient(135deg,#2a6a9c,#1b3a66); }
+.N5{ --img: url(images/actus.jpeg), linear-gradient(135deg,#1f6f78,#1b3a66); }
 
 /*135deg,#1f6f78,#1b3a66 */
 
