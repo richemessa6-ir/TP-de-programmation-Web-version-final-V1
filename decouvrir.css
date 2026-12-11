@@ -1,6 +1,6 @@
 @font-face {
     font-family: ubuntu;
-    src: url(/police/Ubuntu-Light.ttf);
+    src: url(Ubuntu-Light.ttf);
 }
 
 *{
@@ -79,7 +79,7 @@ nav a:hover{
     justify-content: center;
     min-width: 100vh;
     min-height: 40vh;
-    background: linear-gradient(180deg, #000000cc), url(/images/WhatsApp\ Image\ 2026-12-03\ at\ 14.19.59.jpeg);
+    background: linear-gradient(180deg, #000000cc), url(hopital.jpeg);
     margin-bottom: 20px;
     background-position: center;
     background-repeat: no-repeat;
@@ -88,9 +88,12 @@ nav a:hover{
 }
 
 h1{
-    color: var(--bleu-vert-fonce);
-    font-size: 2.8rem;
-    margin-bottom: 10px;
+    text-align: center;
+    
+    font-size: 60px;
+    letter-spacing: 1px;
+    color: #5fd6d0;
+    padding-bottom: 2px;
 }
 
 .section1 h3{
@@ -99,7 +102,9 @@ h1{
 }
 
 .section1 p{
-    color: #EEEEEE;
+    text-align: center;
+    font-size: 20px;
+    color: white;
 }
 
 .infrastructures{
