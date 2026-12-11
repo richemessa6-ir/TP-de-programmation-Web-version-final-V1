@@ -83,7 +83,7 @@ nav a:hover{
 
 /*background image pour la representation de nos services*/
 .background{
-    background: linear-gradient(90deg, #000000d9, #aeaaaa00), url(/images/equipe.jpeg);
+    background: linear-gradient(90deg, #000000d9, #aeaaaa00), url(equipe.jpeg);
     min-width: 100vh;
     min-height: 50vh;
     background-repeat: no-repeat;
@@ -186,7 +186,7 @@ footer{
     background-color: #000b17;
     height: 50vh;
     gap: 45px;
-    padding: px  0px ;
+    padding: 0px  0px ;
 }
 
 .footer-1{
