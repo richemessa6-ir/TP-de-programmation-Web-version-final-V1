@@ -1,6 +1,6 @@
 @font-face {
     font-family: ubuntu;
-    src: url(police/Ubuntu-Light.ttf);
+    src: url(Ubuntu-Light.ttf);
 }
 *{
     padding: 0;
@@ -78,7 +78,7 @@ nav a:hover{
     flex-direction: column;
     height: 40vh;
     justify-content: center;
-    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),url(/images/hopital.jpeg);
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),url(hopital.jpeg);
     
     background-repeat: no-repeat;
     background-size: cover;
